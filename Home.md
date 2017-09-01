@@ -1,0 +1,1 @@
+このWikiはAokashi HomeのHugoテーマ「Aokashi Base」の仕組みを解説するWikiです。
